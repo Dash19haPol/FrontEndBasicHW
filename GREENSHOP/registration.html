@@ -6,51 +6,99 @@
     <title>Registration</title>
 </head>
 <body>
-    <img src="C:\Polovneva Daria\img\X.svg" alt="exit" alt="Иконка">
-    <form action="/submit" method="post" align="center">
+    <img src="C:\Polovneva Daria\img\X.svg" alt="exit" alt="Иконка" style="
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 20px;
+    ">
+    <form action="/submit" method="post" align="center" style="display: flex; flex-direction: column; gap: 15px;">
         <p>
-            <span>Login</span>
-            <span>&nbsp;|&nbsp;</span>
-            <span>Register</span>
+            <span style="font-size: 20px; color: #3D3D3D;">Login</span>
+            <span style="font-size: 18px; color: #3D3D3D;">&nbsp;|&nbsp;</span>
+            <span style="font-size: 20px; color: #46A358;">Register</span>
         </p>
         
         <lable for="">
-            <p>Enter your email and password to register.</p>
-            <input type="text" placeholder="Username">
+            <p style="color: #3D3D3D;">Enter your email and password to register.</p>
+            <input type="text" style="
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;"
+            placeholder="Username">
         </lable>
 
         <label for="">
-            <input type="email" placeholder="Enter your email address">
+            <input type="email" style="
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;"
+            placeholder="Enter your email address">
         </label>
 
-        <div>
-            <input type="password" placeholder="Password">
+        <div style="position: relative;">
+            <input type="password" style="
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;"
+            placeholder="Password">
             <img src="C:\Polovneva Daria\img\Hide.svg" alt="Hide icon" width="13px">
         </div>
 
         <label for="">
-            <input type="password" placeholder="Confirm Password">
+            <input type="password"  style="
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;"
+            placeholder="Confirm Password">
         </label>
         
         <label for="">
-            <input type="button" value="Register">
+            <input type="button" style="
+            background:#46A358;
+            border:1px solid #46A358;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 5px;
+            width: 300px;
+            height: 45px;"
+            value="Register">
         </label>
 
-        <div>
-            <hr noshade>
-            <span>Or register with</span>
-            <hr noshade>
+        <div style="
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+        ">
+            <hr style="flex: 1; width:97px; height: 1px; color: #EAEAEA;" noshade>
+            <span style="color: #3D3D3D;">Or register with</span>
+            <hr style="flex: 1; width:97px; height: 1px; color: #EAEAEA;" noshade>
         </div>
 
         <label for="">
-            <button>
+            <button style="
+                background: #FFF;
+                border:1px solid #EAEAEA;
+                border-radius: 5px;
+                width: 300px;
+                height: 40px;">
                 <img src="C:\Polovneva Daria\img\google.svg" alt="Google icon" width="13px">
                 Continue with Google
             </button>
         </label>
 
         <label for="">
-            <button>
+            <button style="
+            background: #FFF;
+            border:1px solid #EAEAEA;
+            border-radius: 5px;
+            width: 300px;
+            height: 40px;">
                 <img src="C:\Polovneva Daria\img\facebook.svg" alt="Facebook icon" width="13px">
                 Continue with Facebook
             </button>
@@ -58,7 +106,15 @@
         
     </form>
 
-    <section>
+    <section style="
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #46A358;
+    text-align: center;
+    padding: 10px;
+    ">
     </section>
 
 </body>
